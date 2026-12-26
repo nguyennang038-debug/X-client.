@@ -1,0 +1,20 @@
+
+{
+  "schemaVersion": 1,
+  "id": "xclient",
+  "version": "${version}",
+  "name": "X Client",
+  "description": "X Client for Minecraft Java 1.21.11",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.xclient.XClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
